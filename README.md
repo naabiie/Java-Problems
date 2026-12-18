@@ -17,7 +17,7 @@ This repository documents my Java learning journey through simple programs, codi
 ```text
 Java-Problems/
 │
-├── 01-Basics/
+├── 01-Problem-Solving/
 │
 └── README.md
 ```
